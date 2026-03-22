@@ -1,0 +1,38 @@
+{
+  "video": {
+    "source": "data/test_video.mp4",
+    "is_rtsp": false,
+    "frame_skip": 0,
+    "resize_width": 1280,
+    "resize_height": 720
+  },
+  "detection": {
+    "model_path": "models/yolov8n-face.pt",
+    "confidence_threshold": 0.4,
+    "iou_threshold": 0.4
+  },
+  "embedding": {
+    "model_name": "buffalo_sc",
+    "similarity_threshold": 0.45
+  },
+  "tracking": {
+    "max_disappeared": 30,
+    "exit_timeout_seconds": 5
+  },
+  "database": {
+    "host": "localhost",
+    "port": 5432,
+    "name": "face_tracker_db",
+    "user": "postgres",
+    "password": "YOUR_PASSWORD_HERE"
+  },
+  "storage": {
+    "crops_dir": "data/crops",
+    "logs_dir": "data/logs",
+    "registered_faces_dir": "registered_faces"
+  },
+  "logging": {
+    "level": "INFO",
+    "log_file": "data/logs/events.log"
+  }
+}
