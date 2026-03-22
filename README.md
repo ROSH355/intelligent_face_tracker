@@ -256,6 +256,22 @@ SELECT person_uid, first_seen, visit_count FROM persons;
     matching     :     0.8 ms
 =====================================================
 ```
+## Live Dashboard
+
+Run the Streamlit dashboard alongside the tracker:
+```bash
+streamlit run dashboard.py
+```
+
+Open http://localhost:8501 in your browser.
+
+Dashboard shows:
+- Live unique visitor count
+- Registered persons with timestamps  
+- Color-coded ENTRY/EXIT event feed
+- Face crop image gallery
+- Session history
+
 
 ---
 
