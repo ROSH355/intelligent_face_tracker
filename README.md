@@ -275,6 +275,8 @@ Dashboard shows:
 
 ---
 
+Video explanation: [Watch Project Demo](https://drive.google.com/drive/folders/1_ZhmUKUxDExfbuH9MhowBaN76_--ErYg?usp=sharing)
+
 ## Compute Load Estimation
 
 | Hardware | Approx FPS | Suitable For |
